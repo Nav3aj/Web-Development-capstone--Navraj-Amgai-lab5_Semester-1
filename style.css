@@ -1,0 +1,127 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #0d1117;
+    color: white;
+    margin: 0;
+}
+
+header {
+    background: #161b22;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.4);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    margin-left: 18px;
+    text-decoration: none;
+    color: #c9d1d9;
+    font-size: 15px;
+}
+
+.section {
+    padding: 40px;
+    text-align: center;
+}
+
+h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: white;
+}
+
+/* Payments logo row */
+.card-logos {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.card-logos img {
+    height: 45px;
+    padding: 8px;
+    background: white;
+    border-radius: 8px;
+}
+
+/* Feature cards */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #1b222c;
+    padding: 22px;
+    width: 240px;
+    height: 90px;
+    border-radius: 10px;
+    font-size: 15px;
+    text-align: center;
+    box-shadow: 0 0 4px rgba(255,255,255,0.05);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card img {
+    height: 32px;
+    margin-right: 10px;
+}
+
+/* Analytics table */
+.analytics-table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+.analytics-table th,
+.analytics-table td {
+    border: 1px solid #30363d;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Pricing */
+.pricing {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.plan {
+    background: #1b222c;
+    padding: 25px;
+    width: 200px;
+    border-radius: 10px;
+    font-size: 16px;
+    text-align: center;
+    box-shadow: 0 0 4px rgba(255,255,255,0.05);
+}
+
+footer {
+    background: #161b22;
+    padding: 20px;
+    margin-top: 40px;
+    text-align: center;
+    font-size: 14px;
+    color: #777;
+}
